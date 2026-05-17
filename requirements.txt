@@ -1,0 +1,6 @@
+# Dependencies for importing the jarvis package and running its test suites.
+# Production deployment uses Open WebUI Pipelines (containerised), which bundles
+# the Pipelines framework, the Ollama client, and other runtime dependencies.
+# This file lists only what's needed to import the package and run tests locally.
+
+pydantic>=2.0

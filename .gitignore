@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project runtime data — NEVER commit
+data/
+backups/
+failed/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+intent_training.jsonl
+world_state.json
+memory_ledger.db*
+chroma_data/
+
+# Pipelines
+pipelines/storage/
+
+# Local development
+.env.local
+*.local
+
+# Sanitisation tooling — contains pre-redaction patterns, NEVER commit
+sanitise.py
+*.sanitise.tmp
